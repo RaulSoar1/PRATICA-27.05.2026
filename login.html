@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>Login</h2>
+
+    <from action="{{url_for('recebedados')}}" method="post">
+        <label>nome: </label>
+        <input type="text" name="nome"><br/>
+        <label>E-mail: </label>
+         <input type="text" name=""><br/>
+
+         <label>estado:</label>
+         <select name="estado">
+            <option value="RN"> Rio Grande do Norte</option>
+            <option value="PB"> Paraiba </option>
+            <option value="`PE"> Pernambuco</option>
+            <option value="CE"> Ceará </option>
+         </select>
+
+         <label> qual a sua formação?:</label>
+         <input type="radio" name="formacao" value="fundamental">Ensino fundamental<br>
+         <input type="radio" name="formacao" value="medio">Ensino medio<br>
+         <input type="radio" name="formacao" value="superior">Ensino superior<br>
+
+         <label> selecione as modalidades de interesse:</label>
+         <input type="checkbox" name="modalidades" value="natação"> natação<br>
+         <input type="checkbox" name="modalidades" value="vôlei"> vôlei<br>
+         <input type="checkbox" name="modalidades" value="futebol"> futebol<br>
+         <input type="checkbox" name="modalidades" value="judô"> judô<br>
+
+         
+         <button type="submit">enviar</button>
+    </from>
+</from></body>
+</html>
